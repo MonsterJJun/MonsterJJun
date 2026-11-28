@@ -26,7 +26,7 @@ My interests include LLM training, token compression, representation analysis, a
   - Lightweight Prompt Injection Defense via Token Compression and Multi-Layer Early Detection
   - Team DEF, Yeungnam University
   - Nov 27, 2026
-  - [Project Details](awards/adsa-expo-2026/README.md) | [Presentation](awards/adsa-expo-2026/final-presentation.pptx) | [Poster](awards/adsa-expo-2026/poster.pptx)
+  - [Project Details](awards/adsa-expo-2026/README.md) | [Presentation](awards/adsa-expo-2026/final-presentation.pdf) | [Poster](awards/adsa-expo-2026/poster.pdf)
 
 ## Projects
 
