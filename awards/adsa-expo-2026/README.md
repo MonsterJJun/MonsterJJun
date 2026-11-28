@@ -14,5 +14,5 @@ Our team proposed a defense architecture for enterprise LLMs that combines learn
 
 ### Materials
 
-- [Final Presentation (PPTX)](final_presentation.pptx)
-- [Poster (PPTX)](poster.pptx)
+- [Final Presentation (PDF)](final-presentation.pdf)
+- [Poster (PDF)](poster.pdf)
