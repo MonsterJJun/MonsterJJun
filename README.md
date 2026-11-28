@@ -1,44 +1,18 @@
-# Hi, I'm Junseo Choi!
+# ADSA+ EXPO 2026 — 1st Place
 
-Undergraduate researcher at **Yeungnam University**, interested in Large Language Models (LLMs).
+AI & Information Security Ideathon · Team DEF, Yeungnam University · November 27, 2026
 
-My interests include LLM training, token compression, representation analysis, and AI security.
+## Lightweight Prompt Injection Defense via Token Compression and Multi-Layer Early Detection
 
-## About Me
+Our team proposed a defense architecture for enterprise LLMs that combines learned system-prompt compression with cumulative hidden-state classification and early detection, without a separate guard LLM.
 
-- 🎓 Undergraduate student at Yeungnam University
-- 🔬 Conducting research on LLM token compression and representation learning
-- 🧠 Interested in LLM pretraining, post-training, and security
-- 🤗 Hugging Face: [chlwnstj](https://huggingface.co/chlwnstj)
+### Preliminary experiments
 
-## Research
+- **Prompt compression:** On Llama-3.1 8B, a single learned compression token achieved 98.3% style-instruction accuracy versus 96.7% with the original instruction. The original text was not exposed in the reported extraction test.
+- **Hidden-state classification:** On WildJailbreak, the all-layer classifier using Qwen2.5-0.5B achieved F1 of 88.62%, compared with 87.00% for the best single layer and 69.90% for Llama Guard 8B, as reported in the final presentation.
+- **Scope:** Cumulative classification with early termination is a proposed architecture. These preliminary experiments do not establish end-to-end early-exit performance or universal attack resistance.
 
-**Behavior-Equivalent Token Compression**
-- Reproduced a single-token system prompt compression method
-- Investigated Reconstruction, Knowledge Distillation, and Joint training objectives
-- Analyzed token embedding trajectories using PCA and hidden-state representations
-- Presented research at IWEICT 2026
+### Materials
 
-## Projects
-
-**LLM Pretraining from Scratch** *(In Progress)*
-- Implementing a decoder-only Transformer architecture
-- Building tokenization and pretraining data pipelines
-- Exploring model architectures and training techniques
-
-**[TokenCompress](https://github.com/MonsterJJun/TokenCompress)**
-- Experiments on behavior-equivalent token learning
-- Reconstruction and knowledge distillation objectives
-- Embedding and hidden-state analysis
-
-**FindYU — Vision & Agent-Based Lost-and-Found**
-- Developed a prototype using image and text retrieval
-- Integrated VLM-based analysis and agent workflows
-
-## Tech Stack
-
-[![My Skills](https://skillicons.dev/icons?i=python,pytorch,linux,git,docker&theme=dark)](https://skillicons.dev)
-
-**ML / LLM:** PyTorch, Hugging Face Transformers
-
-**Research Interests:** LLM Training, Token Compression, Representation Learning, LLM Security
+- [Final Presentation (PPTX)](final-presentation.pptx)
+- [Poster (PPTX)](poster.pptx)
