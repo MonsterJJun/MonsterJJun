@@ -28,6 +28,10 @@ My interests include LLM training, token compression, representation analysis, a
   - Nov 27, 2026
   - [Project Details](awards/adsa-expo-2026/README.md) | [Presentation](awards/adsa-expo-2026/final-presentation.pdf) | [Poster](awards/adsa-expo-2026/poster.pdf)
 
+- 🏆 **Special Award — FindYU**
+  - AI-based Multimodal Lost-and-Found System
+  - [Project Repository](https://github.com/ingoo09/FindYU)
+
 ## Projects
 
 **LLM Pretraining from Scratch** *(In Progress)*
@@ -40,9 +44,14 @@ My interests include LLM training, token compression, representation analysis, a
 - Reconstruction and knowledge distillation objectives
 - Embedding and hidden-state analysis
 
-**FindYU — Vision & Agent-Based Lost-and-Found**
-- Developed a prototype using image and text retrieval
-- Integrated VLM-based analysis and agent workflows
+[**FindYU — AI-Based Multimodal Lost-and-Found**](https://github.com/ingoo09/FindYU)
+
+*Role: AI / Model Engineering*
+
+- Designed and implemented a multimodal similarity search pipeline
+- Integrated Gemini API, embedding models, and the Argon model
+- Developed image similarity and semantic item-matching algorithms
+- Received a Special Award for the project
 
 ## Tech Stack
 
