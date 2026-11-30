@@ -34,11 +34,6 @@ My interests include LLM training, token compression, representation analysis, a
 
 ## Projects
 
-**LLM Pretraining from Scratch** *(In Progress)*
-- Implementing a decoder-only Transformer architecture
-- Building tokenization and pretraining data pipelines
-- Exploring model architectures and training techniques
-
 **[TokenCompress](https://github.com/MonsterJJun/TokenCompress)**
 - Experiments on behavior-equivalent token learning
 - Reconstruction and knowledge distillation objectives
